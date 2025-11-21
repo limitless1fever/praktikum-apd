@@ -52,5 +52,3 @@
 #     tes = " "*((h-i)*2)
 #     bKanan = "*" * i 
 #     print(bKiri + tes + bKanan)
-
-#test push
